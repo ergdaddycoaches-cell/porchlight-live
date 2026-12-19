@@ -12,6 +12,8 @@
 body{margin:0;background:#14110D}
 a{color:#F2A93B}a:hover{color:#FFC76B}
 .disp{font-family:'Archivo',sans-serif;font-stretch:112%;font-weight:900;letter-spacing:-0.02em;text-transform:uppercase}
+.mark{font-size:34px;white-space:nowrap}
+@media (max-width:430px){.site-bar{padding:14px 16px}.mark{font-size:25px}}
 .mono{font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:22px;letter-spacing:0.04em;text-transform:uppercase}
 .callout{margin:0 0 48px;padding:24px 120px;background:#F2A93B;color:#14110D;font-size:25px;font-weight:700;border-radius:999px}
 @media (max-width:767px){.callout{padding:24px 20px;border-radius:2px}}
@@ -24,10 +26,10 @@ a{color:#F2A93B}a:hover{color:#FFC76B}
 <div style="min-height: 100vh; background: #524C46; color: #F3EBDD; font-family: 'IBM Plex Sans', sans-serif; font-size: 20px; font-weight: 600; line-height: 1.45">
 
 <header style="position: sticky; top: 0; z-index: 10; background: #F3EBDD; border-bottom: 1px solid #C9BBA8">
-<div style="max-width: 1200px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<div class="site-bar" style="max-width: 1200px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
 <a href="#top" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #14110D">
 <svg width="35" height="48" viewBox="0 0 26 36" aria-hidden="true"><circle cx="13" cy="2.5" r="2" fill="#F2A93B"></circle><path d="M6 9 L13 3 L20 9 Z" fill="#14110D"></path><path d="M3 11 H23 L20 8.5 H6 Z" fill="#14110D"></path><path d="M5 11 H21 L19 28 H7 Z" fill="#F2A93B" stroke="#14110D" stroke-width="2" stroke-linejoin="round"></path><path d="M13 11 V28" stroke="#C9821C" stroke-width="1.5"></path><path d="M6 28 H20 L18 32 H8 Z" fill="#14110D"></path></svg>
-<span class="disp" style="font-size: 34px; font-stretch: 112%">Porchlight <span style="color: #F2A93B">Live</span></span>
+<span class="disp mark" style="font-stretch: 112%">Porchlight <span style="color: #F2A93B">Live</span></span>
 </a>
 <a href="https://calendly.com/porchlight-colin/1-1" target="_blank" rel="noopener noreferrer" style="background: #F2A93B; color: #14110D; font-weight: 700; font-size: 17px; text-decoration: none; padding: 14px 24px; border-radius: 2px; min-height: 52px; box-sizing: border-box; display: inline-flex; align-items: center; box-shadow: 0 8px 18px rgba(20, 17, 13, 0.35)">Book a 10-minute call</a>
 </div>
