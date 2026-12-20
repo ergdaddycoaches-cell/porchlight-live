@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GoogleOther
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
