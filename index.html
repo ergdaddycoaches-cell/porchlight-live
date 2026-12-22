@@ -24,6 +24,10 @@ a{color:#F2A93B}a:hover{color:#FFC76B}
 .disp{font-family:'Archivo',sans-serif;font-stretch:112%;font-weight:900;letter-spacing:-0.02em;text-transform:uppercase}
 .mark{font-size:34px;white-space:nowrap}
 @media (max-width:430px){.site-bar{padding:14px 16px}.mark{font-size:25px}}
+.brand-lantern{display:block}
+header .brand-lantern{transform:translateY(-7.75px)}
+footer .brand-lantern{transform:translateY(-0.25px)}
+@media (max-width:430px){header .brand-lantern{transform:translateY(-3.75px)}}
 .mono{font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:22px;letter-spacing:0.04em;text-transform:uppercase}
 .callout{margin:0 0 48px;padding:24px 120px;background:#F2A93B;color:#14110D;font-size:25px;font-weight:700;border-radius:999px}
 @media (max-width:767px){.callout{padding:24px 20px;border-radius:2px}}
@@ -54,8 +58,8 @@ a{color:#F2A93B}a:hover{color:#FFC76B}
 <header style="position: sticky; top: 0; z-index: 10; background: #F3EBDD; border-bottom: 1px solid #C9BBA8">
 <div class="site-bar" style="max-width: 1200px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
 <div>
-<a href="#top" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #14110D">
-<svg width="35" height="48" viewBox="0 0 26 36" aria-hidden="true"><circle cx="13" cy="2.5" r="2" fill="#F2A93B"></circle><path d="M6 9 L13 3 L20 9 Z" fill="#14110D"></path><path d="M3 11 H23 L20 8.5 H6 Z" fill="#14110D"></path><path class="lantern-glass" d="M5 11 H21 L19 28 H7 Z" fill="#F2A93B" stroke="#14110D" stroke-width="2" stroke-linejoin="round"></path><path d="M13 11 V28" stroke="#C9821C" stroke-width="1.5"></path><path d="M6 28 H20 L18 32 H8 Z" fill="#14110D"></path></svg>
+<a href="#top" style="display: flex; align-items: flex-end; gap: 12px; text-decoration: none; color: #14110D">
+<svg class="brand-lantern" width="35" height="48" viewBox="0 0 26 36" aria-hidden="true"><circle cx="13" cy="2.5" r="2" fill="#F2A93B"></circle><path d="M6 9 L13 3 L20 9 Z" fill="#14110D"></path><path d="M3 11 H23 L20 8.5 H6 Z" fill="#14110D"></path><path class="lantern-glass" d="M5 11 H21 L19 28 H7 Z" fill="#F2A93B" stroke="#14110D" stroke-width="2" stroke-linejoin="round"></path><path d="M13 11 V28" stroke="#C9821C" stroke-width="1.5"></path><path d="M6 28 H20 L18 32 H8 Z" fill="#14110D"></path></svg>
 <span class="disp mark" style="font-stretch: 112%">Porchlight <span style="color: #F2A93B">Live</span></span>
 </a>
 <p class="disp" style="margin: 8px 0 0; font-size: 15px; line-height: 1.15; color: #14110D">After-hours patient navigation</p>
@@ -238,7 +242,7 @@ a{color:#F2A93B}a:hover{color:#FFC76B}
 </section>
 
 <footer style="max-width: 1200px; margin: 0 auto; padding: 40px 32px; display: flex; flex-wrap: wrap; gap: 16px 32px; justify-content: space-between; align-items: flex-end; color: #C9BDA8; font-size: 17px">
-<span style="display: flex; flex-direction: column; gap: 4px"><span style="display: inline-flex; align-items: center; gap: 8px"><svg width="16" height="22" viewBox="0 0 26 36" aria-hidden="true"><circle cx="13" cy="2.5" r="2" fill="#F2A93B"></circle><path d="M6 9 L13 3 L20 9 Z" fill="#C9BDA8"></path><path d="M3 11 H23 L20 8.5 H6 Z" fill="#C9BDA8"></path><path d="M5 11 H21 L19 28 H7 Z" fill="#F2A93B" stroke="#C9BDA8" stroke-width="2" stroke-linejoin="round"></path><path d="M13 11 V28" stroke="#C9821C" stroke-width="1.5"></path><path d="M6 28 H20 L18 32 H8 Z" fill="#C9BDA8"></path></svg>Porchlight <span style="color: #F2A93B">Live</span></span><span style="font-size: 15px">A division of Dancecard Inc.</span></span>
+<span style="display: flex; flex-direction: column; gap: 4px"><span style="display: inline-flex; align-items: flex-end; gap: 8px"><svg class="brand-lantern" width="16" height="22" viewBox="0 0 26 36" aria-hidden="true"><circle cx="13" cy="2.5" r="2" fill="#F2A93B"></circle><path d="M6 9 L13 3 L20 9 Z" fill="#C9BDA8"></path><path d="M3 11 H23 L20 8.5 H6 Z" fill="#C9BDA8"></path><path d="M5 11 H21 L19 28 H7 Z" fill="#F2A93B" stroke="#C9BDA8" stroke-width="2" stroke-linejoin="round"></path><path d="M13 11 V28" stroke="#C9821C" stroke-width="1.5"></path><path d="M6 28 H20 L18 32 H8 Z" fill="#C9BDA8"></path></svg>Porchlight <span style="color: #F2A93B">Live</span></span><span style="font-size: 15px">A division of Dancecard Inc.</span></span>
 <span><a href="tel:+14157135661" style="text-decoration: none">415-713-5661</a> · <a href="mailto:colin@porchlightlive.com" style="text-decoration: none">colin@porchlightlive.com</a></span>
 </footer>
 
