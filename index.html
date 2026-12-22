@@ -39,8 +39,8 @@ a{color:#F2A93B}a:hover{color:#FFC76B}
 .cmp-note{font-size:17px;line-height:1.3}
 @media (max-width:760px){.cmp{grid-template-columns:1fr 1fr 1fr}.cmp>.cmp-corner{display:none}.cmp>.cmp-label{grid-column:1 / -1;justify-content:center;font-size:18px;padding-bottom:8px}.cmp>.cmp-gold,.cmp>.cmp-live{font-size:16px;letter-spacing:-0.02em;padding:16px 8px}.cmp-note{font-size:15px}}
 .quote{border:2px solid #F2A93B;box-shadow:0 8px 18px rgba(242,169,59,.55);animation:quote-settle 1s ease-out both;animation-timeline:view();animation-range:entry 0% entry 80%}
-@keyframes quote-settle{from{border-color:#FFC76B;box-shadow:0 0 32px rgba(255,199,107,.95)}to{border-color:#F2A93B;box-shadow:0 8px 18px rgba(242,169,59,.55)}}
-@media (prefers-reduced-motion: reduce){.glow,.quote{animation:none!important}}
+@keyframes quote-settle{from{border-color:#FFC76B;box-shadow:0 0 32px rgba(255,199,107,.95);transform:translateY(18px)}to{border-color:#F2A93B;box-shadow:0 8px 18px rgba(242,169,59,.55);transform:translateY(0)}}
+@media (prefers-reduced-motion: reduce){.glow,.quote{animation:none!important;transform:none!important}}
 @keyframes flicker{0%{opacity:.72}50%{opacity:1}100%{opacity:.8}}
 @keyframes pulse{from{opacity:.65}to{opacity:1}}
 </style>
