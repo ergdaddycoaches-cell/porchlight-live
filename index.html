@@ -73,14 +73,12 @@ footer .brand-lantern{transform:translateY(0.5px)}
 .belief-label{margin:0 0 16px;color:#F2A93B}
 .belief h2{margin:0;font-size:clamp(39px,4.5vw,64px);line-height:.92;color:#F3EBDD}
 .belief-amber{color:#F2A93B}
-.belief-desk,.belief-phone{display:block}
-.belief-phone{display:none}
 .belief-body{margin:28px 0 0;font-size:22px;font-weight:600;line-height:1.55;color:#F3EBDD}
 .belief-close{margin:20px 0 0;font-size:22px;font-weight:700;line-height:1.55;color:#F2A93B}
 .never-heading{flex:1 1 320px}
 .never-title br{display:inline}
 @media (min-width:1180px){.never-heading{flex-basis:420px}}
-@media (max-width:767px){.belief-inner{width:calc(100% - 16px);padding:72px 0}.belief-body,.belief-close{font-size:18px}.belief-desk{display:none}.belief-phone{display:block}}
+@media (max-width:767px){.belief-inner{width:calc(100% - 8px);padding:72px 0}.belief h2{font-size:clamp(27px,7.4vw,30px)}.belief-body,.belief-close{font-size:18px}}
 @keyframes lantern-glow{from{opacity:.78}to{opacity:1}}
 @media (prefers-reduced-motion: reduce){.glow,.quote,.lantern-glass{animation:none!important;transform:none!important}.lantern-glass{opacity:1}}
 @keyframes flicker{0%{opacity:.72}50%{opacity:1}100%{opacity:.8}}
@@ -240,7 +238,7 @@ footer .brand-lantern{transform:translateY(0.5px)}
 <svg class="belief-lantern" width="46" height="64" viewBox="0 0 26 36" aria-hidden="true"><circle cx="13" cy="2.5" r="2" fill="#F2A93B"></circle><path d="M6 9 L13 3 L20 9 Z" fill="#C9BDA8"></path><path d="M3 11 H23 L20 8.5 H6 Z" fill="#C9BDA8"></path><path d="M5 11 H21 L19 28 H7 Z" fill="#F2A93B" stroke="#C9BDA8" stroke-width="2" stroke-linejoin="round"></path><path d="M13 11 V28" stroke="#C9821C" stroke-width="1.5"></path><path d="M6 28 H20 L18 32 H8 Z" fill="#C9BDA8"></path></svg>
 </div>
 <p class="mono belief-label">What we believe</p>
-<h2 class="disp belief-title" aria-label="The more the world automates, the more a real person stands out."><span class="belief-desk" aria-hidden="true">The more the<br>world automates,<br>the more<br><span class="belief-amber">a real person</span><br>stands out.</span><span class="belief-phone" aria-hidden="true">The more<br>the world<br>automates,<br>the more<br><span class="belief-amber">a real person</span><br>stands out.</span></h2>
+<h2 class="disp belief-title">The more the<br>world automates,<br>the more<br><span class="belief-amber">a real person</span><br>stands out.</h2>
 <p class="belief-body">We greet every caller with what restaurateur Will Guidara calls "unreasonable hospitality": more warmth, more curiosity and more help than they expect.</p>
 <p class="belief-close">That's how strangers become customers.</p>
 </div>
