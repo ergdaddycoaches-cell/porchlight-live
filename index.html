@@ -38,7 +38,9 @@ a{color:#F2A93B}a:hover{color:#FFC76B}
 .footer-contact span{line-height:1;transform:translateY(-6px)}
 @media (max-width:980px){.timeline{grid-template-columns:1fr 1fr}.problem-tiles{grid-template-columns:1fr}}
 @media (max-width:520px){.timeline{grid-template-columns:1fr}}
-@media (max-width:430px){.site-bar{padding:14px 16px}.mark{font-size:25px}.header-cta{font-size:15px;padding:10px 14px}}
+@media (max-width:430px){.site-bar{padding:14px 16px}.mark{font-size:25px}.header-cta{font-size:15px;padding:10px 14px}.hero h1{font-size:32px!important}}
+@media (max-width:430px){.trial-bar{font-size:22px!important}}
+@media (max-width:380px){.hero h1{font-size:28px!important}}
 @media (max-height:500px) and (orientation:landscape){.site-bar{padding:8px 16px;flex-wrap:nowrap;gap:12px}.tagline{display:none}.mark{font-size:22px}.header-cta{min-height:40px;padding:8px 12px;font-size:14px}.hero{padding-top:14px!important;padding-bottom:12px!important}.hero h1{font-size:32px!important}.hero-copy{margin-top:10px!important;font-size:18px!important}.hero-actions{margin-top:12px!important}}
 @media (max-width:520px){.footer-contact{flex-direction:column;align-items:flex-start;gap:0}.footer-contact span{display:none}}
 .brand-lantern{display:block}
@@ -49,8 +51,8 @@ footer .brand-lantern{transform:translateY(0.5px)}
 .mono{font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:22px;letter-spacing:0.04em;text-transform:uppercase}
 .callout{margin:0 0 48px;padding:24px 120px;background:#F2A93B;color:#14110D;font-size:25px;font-weight:700;border-radius:999px}
 @media (max-width:767px){.callout{padding:24px 20px;border-radius:2px}}
-.cmp{display:grid;grid-template-columns:1.2fr 1fr 1fr 1.25fr;background:#FFFDF8;border:1px solid #C9BBA8}
-.cmp>div{padding:20px 16px;border-top:1px solid #E4D9C8;display:flex;align-items:center;justify-content:center;text-align:center}
+.cmp{display:grid;grid-template-columns:1.2fr 1fr 1fr 1.25fr;background:#FFFDF8;border:1px solid #C9BBA8;width:100%;max-width:100%}
+.cmp>div{padding:20px 16px;border-top:1px solid #E4D9C8;display:flex;align-items:center;justify-content:center;text-align:center;min-width:0;overflow-wrap:break-word}
 .cmp-corner{border-top:8px solid #C9BBA8}
 .cmp>.cmp-gold,.cmp>.cmp-live{font-family:'Archivo',sans-serif;font-weight:900;font-size:26px;letter-spacing:-0.02em;line-height:1.05;padding:22px 14px}
 .cmp-gold{border-top:8px solid #F2A93B;color:#14110D}
@@ -59,7 +61,7 @@ footer .brand-lantern{transform:translateY(0.5px)}
 .cmp-no{color:#8A3A32}
 .cmp-yes{background:#F3F8F2;color:#1F7A3A;font-weight:700}
 .cmp-note{font-size:17px;line-height:1.3}
-@media (max-width:760px){.cmp{grid-template-columns:1fr 1fr 1fr}.cmp>.cmp-corner{display:none}.cmp>.cmp-label{grid-column:1 / -1;justify-content:center;font-size:18px;padding-bottom:8px}.cmp>.cmp-gold,.cmp>.cmp-live{font-size:16px;letter-spacing:-0.02em;padding:16px 8px}.cmp-note{font-size:15px}}
+@media (max-width:760px){.cmp{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr)}.cmp>.cmp-corner{display:none}.cmp>.cmp-label{grid-column:1 / -1;justify-content:center;font-size:18px;padding-bottom:8px}.cmp>.cmp-gold,.cmp>.cmp-live{font-size:13px;letter-spacing:-0.03em;padding:12px 4px}.cmp>div{padding:12px 6px}.cmp-note{font-size:13px;line-height:1.25}}
 .quote{border:2px solid #F2A93B;box-shadow:0 8px 18px rgba(242,169,59,.55);animation:quote-settle 1s ease-out both;animation-timeline:view();animation-range:entry 0% entry 80%;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 28px;text-align:center}
 @media (max-width:760px){.quote{flex-direction:column;align-items:flex-start;justify-content:center;text-align:left;gap:12px}}
 @keyframes quote-settle{from{border-color:#FFC76B;box-shadow:0 0 32px rgba(255,199,107,.95);transform:translateY(18px)}to{border-color:#F2A93B;box-shadow:0 8px 18px rgba(242,169,59,.55);transform:translateY(0)}}
@@ -253,8 +255,8 @@ footer .brand-lantern{transform:translateY(0.5px)}
 <p style="margin: 16px 0 0; font-size: 24px; font-weight: 600">In ten minutes, we'll look at how many people visit your site after hours and whether we're a good fit.</p>
 </div>
 <a href="https://calendly.com/porchlight-colin/1-1" target="_blank" rel="noopener noreferrer" style="background: #14110D; color: #F3EBDD; font-weight: 700; font-size: 18px; text-decoration: none; padding: 20px 34px; border-radius: 2px; min-height: 56px; box-sizing: border-box; display: inline-flex; align-items: center">Book a 10-minute call</a>
-<div style="flex: 1 1 100%; background: #14110D; color: #F2A93B; padding: 28px 32px">
-<p class="disp" style="margin: 0; font-size: clamp(28px, 3.2vw, 40px); line-height: 1">21-day trial · No retainer · Pay only for booked appointments</p>
+<div style="flex: 1 1 100%; background: #14110D; color: #F2A93B; padding: 28px 32px; box-sizing: border-box; max-width: 100%">
+<p class="disp trial-bar" style="margin: 0; font-size: clamp(28px, 3.2vw, 40px); line-height: 1">21-day trial · No retainer · Pay only for booked appointments</p>
 </div>
 </div>
 </section>
